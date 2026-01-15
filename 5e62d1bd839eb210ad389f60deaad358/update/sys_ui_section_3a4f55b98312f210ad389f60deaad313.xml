@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Product fields" section_id="3a4f55b98312f210ad389f60deaad313" sys_domain="global" table="x_1547296_produc_0_product_return" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>customer_name</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-08 06:48:08</sys_created_on>
+            <sys_id>4b4f55b98312f210ad389f60deaad3af</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Product fields" display_value="Product fields" name="x_1547296_produc_0_product_return" sys_domain="global" view="Default view">3a4f55b98312f210ad389f60deaad313</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-08 06:48:08</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>product_id</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-08 06:48:08</sys_created_on>
+            <sys_id>074f55b98312f210ad389f60deaad3b0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Product fields" display_value="Product fields" name="x_1547296_produc_0_product_return" sys_domain="global" view="Default view">3a4f55b98312f210ad389f60deaad313</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-08 06:48:08</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>reason_for_return</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-08 06:48:08</sys_created_on>
+            <sys_id>cf4f55b98312f210ad389f60deaad3b0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Product fields" display_value="Product fields" name="x_1547296_produc_0_product_return" sys_domain="global" view="Default view">3a4f55b98312f210ad389f60deaad313</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-08 06:48:08</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-08 06:48:08</sys_created_on>
+            <sys_id>8b4f55b98312f210ad389f60deaad3b1</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Product fields" display_value="Product fields" name="x_1547296_produc_0_product_return" sys_domain="global" view="Default view">3a4f55b98312f210ad389f60deaad313</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-08 06:48:08</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>status</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-08 06:48:08</sys_created_on>
+            <sys_id>474f55b98312f210ad389f60deaad3b2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Product fields" display_value="Product fields" name="x_1547296_produc_0_product_return" sys_domain="global" view="Default view">3a4f55b98312f210ad389f60deaad313</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-08 06:48:08</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>purchase_date</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-08 06:48:08</sys_created_on>
+            <sys_id>034f55b98312f210ad389f60deaad3b3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Product fields" display_value="Product fields" name="x_1547296_produc_0_product_return" sys_domain="global" view="Default view">3a4f55b98312f210ad389f60deaad313</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-08 06:48:08</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>request_type</element>
+            <position>6</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-08 06:48:08</sys_created_on>
+            <sys_id>cb4f55b98312f210ad389f60deaad3b3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Product fields" display_value="Product fields" name="x_1547296_produc_0_product_return" sys_domain="global" view="Default view">3a4f55b98312f210ad389f60deaad313</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-08 06:48:08</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.end_split</element>
+            <position>7</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-08 06:48:08</sys_created_on>
+            <sys_id>874f55b98312f210ad389f60deaad3b4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Product fields" display_value="Product fields" name="x_1547296_produc_0_product_return" sys_domain="global" view="Default view">3a4f55b98312f210ad389f60deaad313</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-08 06:48:08</sys_updated_on>
+            <sys_user/>
+            <type>.end_split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>short_description</element>
+            <position>8</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-08 06:48:08</sys_created_on>
+            <sys_id>434f55b98312f210ad389f60deaad3b5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Product fields" display_value="Product fields" name="x_1547296_produc_0_product_return" sys_domain="global" view="Default view">3a4f55b98312f210ad389f60deaad313</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-08 06:48:08</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>description</element>
+            <position>9</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-08 06:48:08</sys_created_on>
+            <sys_id>0f4f55b98312f210ad389f60deaad3b5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Product fields" display_value="Product fields" name="x_1547296_produc_0_product_return" sys_domain="global" view="Default view">3a4f55b98312f210ad389f60deaad313</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-08 06:48:08</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>work_notes</element>
+            <position>10</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-08 06:48:08</sys_created_on>
+            <sys_id>c74f55b98312f210ad389f60deaad3b6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Product fields" display_value="Product fields" name="x_1547296_produc_0_product_return" sys_domain="global" view="Default view">3a4f55b98312f210ad389f60deaad313</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-08 06:48:08</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>reason_of_return</element>
+            <position>11</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-08 06:48:08</sys_created_on>
+            <sys_id>834f55b98312f210ad389f60deaad3b7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Product fields" display_value="Product fields" name="x_1547296_produc_0_product_return" sys_domain="global" view="Default view">3a4f55b98312f210ad389f60deaad313</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-08 06:48:08</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Product fields</caption>
+            <header>false</header>
+            <name>x_1547296_produc_0_product_return</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-08 06:48:07</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3a4f55b98312f210ad389f60deaad313</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1547296_produc_0_product_return</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Product Returns App" source="x_1547296_produc_0">5e62d1bd839eb210ad389f60deaad358</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Product Returns App">5e62d1bd839eb210ad389f60deaad358</sys_scope>
+            <sys_update_name>sys_ui_section_3a4f55b98312f210ad389f60deaad313</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-08 06:48:07</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_metadata_link">
+    <sys_metadata_link action="INSERT_OR_UPDATE">
+        <directory>update</directory>
+        <documentkey>39c26d718352f210ad389f60deaad30b</documentkey>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_decision_question">
+    <sys_decision_question action="DELETE">
+        <active>true</active>
+        <answer/>
+        <condition table="var__m_sys_decision_input_dce0657d8312f210ad389f60deaad36d">u_product_defective=true^EQ<item endquery="false" field="u_product_defective" goto="false" newquery="false" operator="=" or="false" value="true"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <decision_table display_value="Return vs Replacement Decision">dce0657d8312f210ad389f60deaad36d</decision_table>
+        <default_answer>false</default_answer>
+        <input_table>var__m_sys_decision_input_dce0657d8312f210ad389f60deaad36d</input_table>
+        <label>Return vs Replacement Decision_250</label>
+        <marked_for_deletion>true</marked_for_deletion>
+        <order>250</order>
+        <sys_class_name>sys_decision_question</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-08 07:03:21</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>39c26d718352f210ad389f60deaad30b</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Return vs Replacement Decision_250</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Product Returns App" source="x_1547296_produc_0">5e62d1bd839eb210ad389f60deaad358</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Returns App">5e62d1bd839eb210ad389f60deaad358</sys_scope>
+        <sys_update_name>sys_decision_question_39c26d718352f210ad389f60deaad30b</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-10 17:03:00</sys_updated_on>
+    </sys_decision_question>
+</record_update>
+]]></payload>
+        <sys_class_name>sys_metadata_link</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-08 07:03:21</sys_created_on>
+        <sys_id>3dc26d718352f210ad389f60deaad30c</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Return vs Replacement Decision_250</sys_name>
+        <sys_package display_value="Product Returns App" source="x_1547296_produc_0">5e62d1bd839eb210ad389f60deaad358</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Returns App">5e62d1bd839eb210ad389f60deaad358</sys_scope>
+        <sys_update_name>sys_metadata_link_3dc26d718352f210ad389f60deaad30c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-10 17:23:34</sys_updated_on>
+        <tablename>sys_decision_question</tablename>
+    </sys_metadata_link>
+</record_update>

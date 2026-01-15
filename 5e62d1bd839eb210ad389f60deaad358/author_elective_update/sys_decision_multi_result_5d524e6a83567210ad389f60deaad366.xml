@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_decision_multi_result">
+    <sys_decision_multi_result action="DELETE">
+        <decision_table display_value="Return vs Replacement Decision delta">32ce39a283567210ad389f60deaad349</decision_table>
+        <label>Route to Returns Team: Return Team</label>
+        <result_elements/>
+        <sys_class_name>sys_decision_multi_result</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-10 17:16:40</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>5d524e6a83567210ad389f60deaad366</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Route to Returns Team: Return Team</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Product Returns App" source="x_1547296_produc_0">5e62d1bd839eb210ad389f60deaad358</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Returns App">5e62d1bd839eb210ad389f60deaad358</sys_scope>
+        <sys_update_name>sys_decision_multi_result_5d524e6a83567210ad389f60deaad366</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-10 17:16:40</sys_updated_on>
+    </sys_decision_multi_result>
+    <sys_variable_value action="DELETE" query="document_key=5d524e6a83567210ad389f60deaad366"/>
+    <sys_variable_value action="DELETE">
+        <document>sys_decision_multi_result</document>
+        <document_key>5d524e6a83567210ad389f60deaad366</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-10 17:16:40</sys_created_on>
+        <sys_id>59524e6a83567210ad389f60deaad368</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-10 17:16:40</sys_updated_on>
+        <value>4f3e396283567210ad389f60deaad3b2</value>
+        <variable display_value="Route to Returns Team">4d524e6a83567210ad389f60deaad30c</variable>
+    </sys_variable_value>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Product Returns App">5e62d1bd839eb210ad389f60deaad358</application>
+        <file_path/>
+        <instance_id>04acfad0fb02de901feef633beefdccb</instance_id>
+        <instance_name>dev290326</instance_name>
+        <name>sys_decision_multi_result_5d524e6a83567210ad389f60deaad366</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_decision_multi_result"><sys_decision_multi_result action="INSERT_OR_UPDATE"><decision_table display_value="Return vs Replacement Decision delta">32ce39a283567210ad389f60deaad349</decision_table><label>Route to Returns Team: Return Team</label><result_elements/><sys_class_name>sys_decision_multi_result</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-01-10 17:16:40</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>5d524e6a83567210ad389f60deaad366</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Route to Returns Team: Return Team</sys_name><sys_overrides/><sys_package display_value="Product Returns App" source="x_1547296_produc_0">5e62d1bd839eb210ad389f60deaad358</sys_package><sys_policy/><sys_scope display_value="Product Returns App">5e62d1bd839eb210ad389f60deaad358</sys_scope><sys_update_name>sys_decision_multi_result_5d524e6a83567210ad389f60deaad366</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-01-10 17:16:40</sys_updated_on></sys_decision_multi_result><sys_variable_value action="delete_multiple" query="document_key=5d524e6a83567210ad389f60deaad366"/><sys_variable_value action="INSERT_OR_UPDATE"><document>sys_decision_multi_result</document><document_key>5d524e6a83567210ad389f60deaad366</document_key><order>100</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-01-10 17:16:40</sys_created_on><sys_id>59524e6a83567210ad389f60deaad368</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-01-10 17:16:40</sys_updated_on><value>4f3e396283567210ad389f60deaad3b2</value><variable display_value="Route to Returns Team">4d524e6a83567210ad389f60deaad30c</variable></sys_variable_value></record_update>]]></payload>
+        <payload_hash>-532340005</payload_hash>
+        <record_name>Route to Returns Team: Return Team</record_name>
+        <reverted_from/>
+        <source>1e62d1bd839eb210ad389f60deaad36d</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-10 17:16:40</sys_created_on>
+        <sys_id>9d524e6a83567210ad389f60deaad36c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ba8e8fe760000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-10 17:16:40</sys_updated_on>
+        <type>Decision Table Multiple Result</type>
+        <update_guid>5d524e6a795672105a334fb546f4cb6b</update_guid>
+        <update_guid_history>5d524e6a795672105a334fb546f4cb6b:-532340005</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-10 17:23:35</sys_created_on>
+        <sys_db_object display_value="" name="sys_decision_multi_result">sys_decision_multi_result</sys_db_object>
+        <sys_id>414083282047457f9d0418da9798cf01</sys_id>
+        <sys_metadata>5d524e6a83567210ad389f60deaad366</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Route to Returns Team: Return Team</sys_name>
+        <sys_package display_value="Product Returns App" source="x_1547296_produc_0">5e62d1bd839eb210ad389f60deaad358</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Product Returns App">5e62d1bd839eb210ad389f60deaad358</sys_scope>
+        <sys_scope_delete display_value="">0b91ea997a1d4cc9830f61d4631468f9</sys_scope_delete>
+        <sys_update_name>sys_decision_multi_result_5d524e6a83567210ad389f60deaad366</sys_update_name>
+        <sys_update_version display_value="sys_decision_multi_result_5d524e6a83567210ad389f60deaad366">9d524e6a83567210ad389f60deaad36c</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-10 17:23:35</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

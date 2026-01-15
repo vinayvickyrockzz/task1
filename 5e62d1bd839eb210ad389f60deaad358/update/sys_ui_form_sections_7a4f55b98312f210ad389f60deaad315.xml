@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="7a4f55b98312f210ad389f60deaad315" sys_domain="global" table="x_1547296_produc_0_product_return" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-08 06:48:08</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>764f55b98312f210ad389f60deaad366</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1547296_produc_0_product_return" name="x_1547296_produc_0_product_return" sys_domain="global" view="Default view">7a4f55b98312f210ad389f60deaad315</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_1547296_produc_0_product_return" sys_domain="global" view="Default view">09a2d9bd839eb210ad389f60deaad3db</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-08 06:48:08</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-08 06:48:08</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>3e4f55b98312f210ad389f60deaad367</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1547296_produc_0_product_return" name="x_1547296_produc_0_product_return" sys_domain="global" view="Default view">7a4f55b98312f210ad389f60deaad315</sys_ui_form>
+            <sys_ui_section caption="Product fields" display_value="Product fields" name="x_1547296_produc_0_product_return" sys_domain="global" view="Default view">3a4f55b98312f210ad389f60deaad313</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-08 06:48:08</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1547296_produc_0_product_return</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-01-08 06:48:07</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>7a4f55b98312f210ad389f60deaad315</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1547296_produc_0_product_return</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Product Returns App" source="x_1547296_produc_0">5e62d1bd839eb210ad389f60deaad358</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Product Returns App">5e62d1bd839eb210ad389f60deaad358</sys_scope>
+            <sys_update_name>sys_ui_form_sections_7a4f55b98312f210ad389f60deaad315</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-01-08 06:48:07</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

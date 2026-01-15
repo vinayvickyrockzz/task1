@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="78a2d9bd839eb210ad389f60deaad362" extends="task" label="Product Return " max_length="40" name="x_1547296_produc_0_product_return" type="collection">
+        <element choice="3" label="Request Type" max_length="40" name="request_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Return" sequence="0" value="return"/>
+                <element inactive_on_update="false" label="Replacement" sequence="1" value="replacement"/>
+            </choice>
+        </element>
+        <element label="Reason for Return" max_length="40" name="reason_for_return" type="string"/>
+        <element label="Product ID" max_length="40" name="product_id" type="string"/>
+        <element choice="3" label="status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="In Progress" sequence="100" value="In Progress"/>
+                <element inactive_on_update="false" label="New" sequence="200" value="New"/>
+                <element inactive_on_update="false" label="Completed" sequence="300" value="Completed"/>
+            </choice>
+        </element>
+        <element label="Purchase Date" max_length="40" name="purchase_date" type="glide_date"/>
+        <element label="Customer Name" max_length="40" name="customer_name" type="string"/>
+        <element label="Reason of return" max_length="40" name="reason_of_return" type="string"/>
+    </element>
+</database>

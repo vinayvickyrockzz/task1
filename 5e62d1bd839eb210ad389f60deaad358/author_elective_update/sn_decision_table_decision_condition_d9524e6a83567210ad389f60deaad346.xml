@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_decision_table_decision_condition">
+    <sn_decision_table_decision_condition action="DELETE">
+        <decision_input display_value="Request Type">f052866a83567210ad389f60deaad3c8</decision_input>
+        <decision_table display_value="Return vs Replacement Decision delta">32ce39a283567210ad389f60deaad349</decision_table>
+        <default_operator>=</default_operator>
+        <description>If Request Type = Return and Product defective within 30 days → Route to Returns Team</description>
+        <field/>
+        <field_label/>
+        <field_parent_table/>
+        <label>If Request Type = Return and Product defective</label>
+        <order>100</order>
+        <parent/>
+        <reference/>
+        <sys_class_name>sn_decision_table_decision_condition</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-10 17:16:40</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_id>d9524e6a83567210ad389f60deaad346</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Product Returns App" source="x_1547296_produc_0">5e62d1bd839eb210ad389f60deaad358</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Returns App">5e62d1bd839eb210ad389f60deaad358</sys_scope>
+        <sys_update_name>sn_decision_table_decision_condition_d9524e6a83567210ad389f60deaad346</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-10 17:16:40</sys_updated_on>
+        <type display_value="Choice">5217a7c1bf3320001875647fcf0739b7</type>
+    </sn_decision_table_decision_condition>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Product Returns App">5e62d1bd839eb210ad389f60deaad358</application>
+        <file_path/>
+        <instance_id>04acfad0fb02de901feef633beefdccb</instance_id>
+        <instance_name>dev290326</instance_name>
+        <name>sn_decision_table_decision_condition_d9524e6a83567210ad389f60deaad346</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sn_decision_table_decision_condition"><sn_decision_table_decision_condition action="INSERT_OR_UPDATE"><decision_input display_value="Request Type">f052866a83567210ad389f60deaad3c8</decision_input><decision_table display_value="Return vs Replacement Decision delta">32ce39a283567210ad389f60deaad349</decision_table><default_operator>=</default_operator><description>If Request Type = Return and Product defective within 30 days → Route to Returns Team</description><field/><field_label/><field_parent_table/><label>If Request Type = Return and Product defective</label><order>100</order><parent/><reference/><sys_class_name>sn_decision_table_decision_condition</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-01-10 17:16:40</sys_created_on><sys_domain>global</sys_domain><sys_id>d9524e6a83567210ad389f60deaad346</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_package display_value="Product Returns App" source="x_1547296_produc_0">5e62d1bd839eb210ad389f60deaad358</sys_package><sys_policy/><sys_scope display_value="Product Returns App">5e62d1bd839eb210ad389f60deaad358</sys_scope><sys_update_name>sn_decision_table_decision_condition_d9524e6a83567210ad389f60deaad346</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-01-10 17:16:40</sys_updated_on><type display_value="Choice">5217a7c1bf3320001875647fcf0739b7</type></sn_decision_table_decision_condition></record_update>]]></payload>
+        <payload_hash>-413740705</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>1e62d1bd839eb210ad389f60deaad36d</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-10 17:16:40</sys_created_on>
+        <sys_id>15524e6a83567210ad389f60deaad363</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ba8e8fdbd0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-10 17:16:40</sys_updated_on>
+        <type>Decision Condition</type>
+        <update_guid>d1524e6a9956721070892b685282b362</update_guid>
+        <update_guid_history>d1524e6a9956721070892b685282b362:-413740705</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">3ae3ce2e83567210ad389f60deaad3c5</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-10 17:23:35</sys_created_on>
+        <sys_db_object display_value="" name="sn_decision_table_decision_condition">sn_decision_table_decision_condition</sys_db_object>
+        <sys_id>175dc75e8c4b435383748b4cd9383a31</sys_id>
+        <sys_metadata>d9524e6a83567210ad389f60deaad346</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Product Returns App" source="x_1547296_produc_0">5e62d1bd839eb210ad389f60deaad358</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Product Returns App">5e62d1bd839eb210ad389f60deaad358</sys_scope>
+        <sys_scope_delete display_value="">0b91ea997a1d4cc9830f61d4631468f9</sys_scope_delete>
+        <sys_update_name>sn_decision_table_decision_condition_d9524e6a83567210ad389f60deaad346</sys_update_name>
+        <sys_update_version display_value="sn_decision_table_decision_condition_d9524e6a83567210ad389f60deaad346">15524e6a83567210ad389f60deaad363</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-10 17:23:35</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

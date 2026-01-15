@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_canvas">
+    <par_dashboard_canvas action="DELETE">
+        <dashboard display_value="Complaint Dashboard">23d8b5bd83d2f210ad389f60deaad3f3</dashboard>
+        <dashboard_tab display_value="New Tab 4">abd839bd83d2f210ad389f60deaad359</dashboard_tab>
+        <layout>[]</layout>
+        <sys_class_name>par_dashboard_canvas</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-08 08:39:52</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>6fd839bd83d2f210ad389f60deaad35d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package display_value="Product Returns App" source="x_1547296_produc_0">5e62d1bd839eb210ad389f60deaad358</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Returns App">5e62d1bd839eb210ad389f60deaad358</sys_scope>
+        <sys_update_name>par_dashboard_canvas_6fd839bd83d2f210ad389f60deaad35d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-08 08:39:52</sys_updated_on>
+    </par_dashboard_canvas>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Product Returns App">5e62d1bd839eb210ad389f60deaad358</application>
+        <file_path/>
+        <instance_id>04acfad0fb02de901feef633beefdccb</instance_id>
+        <instance_name>dev290326</instance_name>
+        <name>par_dashboard_canvas_6fd839bd83d2f210ad389f60deaad35d</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_canvas"><par_dashboard_canvas action="INSERT_OR_UPDATE"><dashboard display_value="Complaint Dashboard">23d8b5bd83d2f210ad389f60deaad3f3</dashboard><dashboard_tab display_value="New Tab 4">abd839bd83d2f210ad389f60deaad359</dashboard_tab><layout>[]</layout><sys_class_name>par_dashboard_canvas</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-01-08 08:39:52</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>6fd839bd83d2f210ad389f60deaad35d</sys_id><sys_mod_count>0</sys_mod_count><sys_name/><sys_overrides/><sys_package display_value="Product Returns App" source="x_1547296_produc_0">5e62d1bd839eb210ad389f60deaad358</sys_package><sys_policy/><sys_scope display_value="Product Returns App">5e62d1bd839eb210ad389f60deaad358</sys_scope><sys_update_name>par_dashboard_canvas_6fd839bd83d2f210ad389f60deaad35d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-01-08 08:39:52</sys_updated_on></par_dashboard_canvas></record_update>]]></payload>
+        <payload_hash>-865463963</payload_hash>
+        <record_name/>
+        <reverted_from/>
+        <source>1e62d1bd839eb210ad389f60deaad36d</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-08 08:39:52</sys_created_on>
+        <sys_id>afd839bd83d2f210ad389f60deaad360</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19b9cc320cd0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-08 08:39:52</sys_updated_on>
+        <type>PAR Dashboard Page Canvas</type>
+        <update_guid>6fd839bd02d2f21014ce0b8788be985f</update_guid>
+        <update_guid_history>6fd839bd02d2f21014ce0b8788be985f:-865463963</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">cff83dbd83d2f210ad389f60deaad3ce</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-08 08:40:22</sys_created_on>
+        <sys_db_object display_value="" name="par_dashboard_canvas">par_dashboard_canvas</sys_db_object>
+        <sys_id>0f9a373b8bdd40208c5562da277da900</sys_id>
+        <sys_metadata>6fd839bd83d2f210ad389f60deaad35d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Product Returns App" source="x_1547296_produc_0">5e62d1bd839eb210ad389f60deaad358</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Product Returns App">5e62d1bd839eb210ad389f60deaad358</sys_scope>
+        <sys_scope_delete display_value="">0b91ea997a1d4cc9830f61d4631468f9</sys_scope_delete>
+        <sys_update_name>par_dashboard_canvas_6fd839bd83d2f210ad389f60deaad35d</sys_update_name>
+        <sys_update_version display_value="par_dashboard_canvas_6fd839bd83d2f210ad389f60deaad35d">afd839bd83d2f210ad389f60deaad360</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-08 08:40:22</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

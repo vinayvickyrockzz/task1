@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_decision_multi_result">
+    <sys_decision_multi_result action="DELETE">
+        <decision_table display_value="Return vs Replacement Decision">dce0657d8312f210ad389f60deaad36d</decision_table>
+        <label>Assigned Team or Routing Group: Service Desk</label>
+        <result_elements/>
+        <sys_class_name>sys_decision_multi_result</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-08 08:38:14</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>f378b97d83d2f210ad389f60deaad3a2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Assigned Team or Routing Group: Service Desk</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Product Returns App" source="x_1547296_produc_0">5e62d1bd839eb210ad389f60deaad358</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Product Returns App">5e62d1bd839eb210ad389f60deaad358</sys_scope>
+        <sys_update_name>sys_decision_multi_result_f378b97d83d2f210ad389f60deaad3a2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-08 08:38:14</sys_updated_on>
+    </sys_decision_multi_result>
+    <sys_variable_value action="DELETE" query="document_key=f378b97d83d2f210ad389f60deaad3a2"/>
+    <sys_variable_value action="DELETE">
+        <document>sys_decision_multi_result</document>
+        <document_key>f378b97d83d2f210ad389f60deaad3a2</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-08 08:38:14</sys_created_on>
+        <sys_id>3378b97d83d2f210ad389f60deaad3a3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-08 08:38:14</sys_updated_on>
+        <value>d625dccec0a8016700a222a0f7900d06</value>
+        <variable display_value="Assigned Team or Routing Group">a378b97d83d2f210ad389f60deaad364</variable>
+    </sys_variable_value>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Product Returns App">5e62d1bd839eb210ad389f60deaad358</application>
+        <file_path/>
+        <instance_id>04acfad0fb02de901feef633beefdccb</instance_id>
+        <instance_name>dev290326</instance_name>
+        <name>sys_decision_multi_result_f378b97d83d2f210ad389f60deaad3a2</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_decision_multi_result"><sys_decision_multi_result action="INSERT_OR_UPDATE"><decision_table display_value="Return vs Replacement Decision">dce0657d8312f210ad389f60deaad36d</decision_table><label>Assigned Team or Routing Group: Service Desk</label><result_elements/><sys_class_name>sys_decision_multi_result</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-01-08 08:38:14</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>f378b97d83d2f210ad389f60deaad3a2</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Assigned Team or Routing Group: Service Desk</sys_name><sys_overrides/><sys_package display_value="Product Returns App" source="x_1547296_produc_0">5e62d1bd839eb210ad389f60deaad358</sys_package><sys_policy/><sys_scope display_value="Product Returns App">5e62d1bd839eb210ad389f60deaad358</sys_scope><sys_update_name>sys_decision_multi_result_f378b97d83d2f210ad389f60deaad3a2</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-01-08 08:38:14</sys_updated_on></sys_decision_multi_result><sys_variable_value action="delete_multiple" query="document_key=f378b97d83d2f210ad389f60deaad3a2"/><sys_variable_value action="INSERT_OR_UPDATE"><document>sys_decision_multi_result</document><document_key>f378b97d83d2f210ad389f60deaad3a2</document_key><order>100</order><sys_class_name>sys_variable_value</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-01-08 08:38:14</sys_created_on><sys_id>3378b97d83d2f210ad389f60deaad3a3</sys_id><sys_mod_count>0</sys_mod_count><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-01-08 08:38:14</sys_updated_on><value>d625dccec0a8016700a222a0f7900d06</value><variable display_value="Assigned Team or Routing Group">a378b97d83d2f210ad389f60deaad364</variable></sys_variable_value></record_update>]]></payload>
+        <payload_hash>1249091017</payload_hash>
+        <record_name>Assigned Team or Routing Group: Service Desk</record_name>
+        <reverted_from/>
+        <source>1e62d1bd839eb210ad389f60deaad36d</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-08 08:38:14</sys_created_on>
+        <sys_id>bf78b97d83d2f210ad389f60deaad3a6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19b9cc1a4aa0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-08 08:38:14</sys_updated_on>
+        <type>Decision Table Multiple Result</type>
+        <update_guid>7f78b97d6bd2f21064ecb1178f0db7a5</update_guid>
+        <update_guid_history>7f78b97d6bd2f21064ecb1178f0db7a5:1249091017</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-01-10 17:23:32</sys_created_on>
+        <sys_db_object display_value="" name="sys_decision_multi_result">sys_decision_multi_result</sys_db_object>
+        <sys_id>03043b3f94ab4cfda2984c354b7f6341</sys_id>
+        <sys_metadata>f378b97d83d2f210ad389f60deaad3a2</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Assigned Team or Routing Group: Service Desk</sys_name>
+        <sys_package display_value="Product Returns App" source="x_1547296_produc_0">5e62d1bd839eb210ad389f60deaad358</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Product Returns App">5e62d1bd839eb210ad389f60deaad358</sys_scope>
+        <sys_scope_delete display_value="">0b91ea997a1d4cc9830f61d4631468f9</sys_scope_delete>
+        <sys_update_name>sys_decision_multi_result_f378b97d83d2f210ad389f60deaad3a2</sys_update_name>
+        <sys_update_version display_value="sys_decision_multi_result_f378b97d83d2f210ad389f60deaad3a2">bf78b97d83d2f210ad389f60deaad3a6</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-01-10 17:23:32</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
